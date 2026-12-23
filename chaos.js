@@ -3,6 +3,7 @@
   const section = document.querySelector('#chaos');
   if (!section || section.hidden) return;
   const studies = [
+    {id:'yacht', name:'Yacht Configurator', category:'PIXEL STREAMING', description:'Customize a yacht across independent browser sessions.', href:'projects/16-yacht/index.html', color:'#82c9df'},
     {id:'147', name:'Project 147', category:'CONNECTED SYSTEMS', description:'Separate signals. One shared experience.', href:'projects/02-147/index.html', color:'#ff784b'},
     {id:'diage', name:'DIAGE Festival', category:'SOUND INTO LIGHT', description:'A wave of sound becomes a live visual world.', href:'projects/05-diage/index.html', color:'#d5a5e5'},
     {id:'invisible', name:'Invisible', category:'CHARACTER & CRAFT', description:'A character comes together, one connection at a time.', href:'projects/01-invisible/index.html', color:'#a6d5bd'},
@@ -28,7 +29,7 @@
   let previousOverflow='';
   const ring = document.querySelector('#perspective-ring');
   const reduced = () => document.documentElement.classList.contains('motion-off');
-  let studyIndex=0, width=1, height=1, frame=0, last=0, inView=false;
+  let studyIndex=Math.floor(Math.random()*studies.length), width=1, height=1, frame=0, last=0, inView=false;
   let yaw=.62, pitch=-.36, viewYaw=yaw, viewPitch=pitch, vx=0, vy=0;
   let drag=null, solved=false, particles=[], seed=147, lastState='', formCanvas=null, reveal=0;
   function random() { seed=(seed*1664525+1013904223)>>>0;return seed/4294967296; }
@@ -231,7 +232,20 @@
     schedule();
   });
   hint.addEventListener('click',()=>{if(solved){selectStudy();return;}yaw=.14;pitch=-.10;vx=0;vy=0;hint.innerHTML='Try left + down <span>↙</span>';schedule();});
-  function nextStudy(){studyIndex=(studyIndex+1)%studies.length;selectStudy();canvas.focus();}
+  let remaining = [];
+  function drawNextIndex() {
+    if (studies.length < 2) return studyIndex;
+    if (!remaining.length) {
+      remaining = studies.map((_, index) => index).filter(index => index !== studyIndex);
+      for (let i = remaining.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [remaining[i], remaining[j]] = [remaining[j], remaining[i]];
+      }
+      remaining.unshift(studyIndex);
+    }
+    return remaining.pop();
+  }
+  function nextStudy(){studyIndex=drawNextIndex();selectStudy();canvas.focus();}
   next.addEventListener('click',nextStudy);skip.addEventListener('click',nextStudy);next.hidden=studies.length<2;skip.hidden=studies.length<2;
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;if(inView){last=0;schedule();}else{cancelAnimationFrame(frame);frame=0;endDrag();vx=0;vy=0;} }).observe(section);

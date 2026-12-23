@@ -3,7 +3,14 @@ function drawPerspectiveShape(c,id) {
   const disk=(x,y,r)=>{c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();};
   const polygon=points=>{c.beginPath();c.moveTo(...points[0]);for(const point of points.slice(1))c.lineTo(...point);c.closePath();c.fill();};
   const stroke=(points,width)=>{c.lineWidth=width;c.lineCap='round';c.lineJoin='round';c.beginPath();c.moveTo(...points[0]);for(const point of points.slice(1))c.lineTo(...point);c.stroke();};
-    if (id === '147') {
+    if (id === 'yacht') {
+      polygon([[126,190],[475,190],[415,255],[193,255]]);
+      polygon([[218,182],[249,123],[348,123],[390,182]]);
+      c.fillRect(275,98,58,17);
+      stroke([[110,277],[165,287],[220,277],[275,287],[330,277],[385,287],[440,277],[490,286]],8);
+      c.globalCompositeOperation='destination-out';
+      polygon([[263,138],[338,138],[361,169],[247,169]]);
+    } else if (id === '147') {
       // A game controller: readable at a glance, with cut-out controls.
       c.beginPath();c.moveTo(195,90);c.bezierCurveTo(150,87,140,127,122,211);c.bezierCurveTo(111,267,152,280,187,243);c.lineTo(224,208);c.lineTo(376,208);c.lineTo(413,243);c.bezierCurveTo(448,280,489,267,478,211);c.bezierCurveTo(460,127,450,87,405,90);c.quadraticCurveTo(300,116,195,90);c.fill();
       c.globalCompositeOperation='destination-out';c.fillRect(188,132,17,62);c.fillRect(166,154,62,17);
