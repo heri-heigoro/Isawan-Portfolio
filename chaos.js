@@ -118,7 +118,7 @@
   }
   function closeDiscovery() {
     overlay.hidden=true;unlockBackground();section.classList.remove('discovery-open');previewRequest++;stopPreview();
-    reopen.hidden=false;canvas.focus({preventScroll:true});
+    studyIndex=drawNextIndex();selectStudy();canvas.focus({preventScroll:true});
   }
   document.querySelector('#perspective-close').addEventListener('click',closeDiscovery);
   overlay.addEventListener('keydown',e=>{
