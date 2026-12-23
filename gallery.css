@@ -9,3 +9,7 @@
 .detail-role p:last-child{font-size:16px;line-height:1.75;color:#c1c7ce;margin-bottom:0}
 .detail-intro>p.ownership{font-size:12px;margin-bottom:18px}
 @media(max-width:600px){.detail-role p:last-child{font-size:15px}}
+
+.commission-feature{margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid #556678;border-left:4px solid #a6c5e7;border-radius:12px;background:rgba(140,180,220,.06)}
+.commission-feature h2{font-size:clamp(1.6rem,4vw,3.1rem);line-height:1.1;margin:.5rem 0 1rem}
+.commission-links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1rem}
