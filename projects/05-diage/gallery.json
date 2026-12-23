@@ -1,0 +1,40 @@
+{
+  "title": "DIAGE Festival",
+  "category": "LIVE AUDIOVISUAL SYSTEM · 2026",
+  "summary": "A live performance at DIAGE Festival turns sound into changes in character expression, materials and lighting.",
+  "role": "I designed the live control system, set up the Unreal Engine project and built the connections between audio inputs, visual effects and performer controls.",
+  "externalLink": "https://www.diagefestival.com/",
+  "externalLabel": "Visit festival website",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/diage_act1_clip.mp4",
+      "caption": "Act 1 · live audiovisual performance",
+      "poster": "media/diage_act1_clip.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/diage_act1_clip2.mp4",
+      "caption": "Act 1 · projection and performance view",
+      "poster": "media/diage_act1_clip2.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/diage_act2_clip.mp4",
+      "caption": "Act 2 · live audiovisual performance",
+      "poster": "media/diage_act2_clip.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/diage_act3_clip1.mp4",
+      "caption": "Act 3 · stage and performer view",
+      "poster": "media/diage_act3_clip1.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/diage_act3_clip2.mp4",
+      "caption": "Act 3 · live projection view",
+      "poster": "media/diage_act3_clip2.jpg"
+    }
+  ]
+}

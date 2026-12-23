@@ -1,0 +1,16 @@
+{
+  "title": "Hot Wings: Overdrive",
+  "category": "UNITY · ROGUELITE ACTION",
+  "summary": "A kitchen survival game where rising heat forces players to move between hazards and safe zones.",
+  "role": "I designed and built the game solo in a 12-hour sprint for Thailand Summer Jam 2026, then made it playable in browsers and on Windows.",
+  "externalLink": "https://vmukgoma.itch.io/hot-wings-overdrive",
+  "externalLabel": "View game on itch.io",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/2611_HotwingOverdrive.mp4",
+      "caption": "Hot Wings: Overdrive · gameplay",
+      "poster": "media/2611_HotwingOverdrive.jpg"
+    }
+  ]
+}

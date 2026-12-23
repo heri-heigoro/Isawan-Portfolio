@@ -1,0 +1,22 @@
+{
+  "title": "Invisible",
+  "category": "3D ANIMATION · AFX SIMULATION STUDIO PROJECT",
+  "summary": "A collaborative 3D animated film produced by the AFX Simulation Studio team.",
+  "role": "I led rigging and designed the production pipeline from the start. I supervised quality checks and helped the team resolve production issues through delivery.",
+  "externalLink": "https://www.youtube.com/watch?v=9-jZ_ckBGgI",
+  "externalLabel": "Watch Invisible on YouTube",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/rigging-reel.mp4",
+      "caption": "Rigging reel · Cen character controls, arm stretch, foot poses, animated scene, and backpack prop rig",
+      "poster": "media/rigging-reel.jpg"
+    },
+    {
+      "type": "image",
+      "src": "media/rigging-course.gif",
+      "caption": "Rigging tutorial series authored by Isawan · separate educational work",
+      "alt": "A screen capture showing Isawan Chaimanadech’s rigging tutorial playlist"
+    }
+  ]
+}

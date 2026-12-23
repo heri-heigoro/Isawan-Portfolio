@@ -1,0 +1,16 @@
+{
+  "title": "Yacht Configurator",
+  "category": "UNREAL ENGINE · MULTI-SESSION PIXEL STREAMING",
+  "summary": "A browser-based yacht configurator lets visitors switch between four environments and four camera views, then customize the materials.",
+  "role": "I designed and built the Unreal Engine configurator in 10 days, from the initial architecture through a working multi-session Pixel Streaming prototype.",
+  "externalLink": "",
+  "externalLabel": "",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/sessions.mp4",
+      "caption": "Three simultaneous browser sessions alongside GPU activity",
+      "poster": "media/sessions.jpg"
+    }
+  ]
+}

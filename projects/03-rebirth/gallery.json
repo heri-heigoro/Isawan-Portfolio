@@ -1,0 +1,16 @@
+{
+  "title": "Rebirth Royale ’95",
+  "category": "TWO-PLAYER MOTION GAME · 2026",
+  "summary": "Two players use their bodies to dodge hazards and match poses in front of a single webcam.",
+  "role": "As the sole programmer, I designed and built the tracking and gameplay systems in Unity. kowsuai designed the game and Sinin.me engineered the sound.",
+  "externalLink": "https://vmukgoma.itch.io/rebirth-royale-95",
+  "externalLabel": "Play the prototype",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/2611_RebirthRoyale.mp4",
+      "caption": "Rebirth Royale ’95 · gameplay",
+      "poster": "media/2611_RebirthRoyale.jpg"
+    }
+  ]
+}

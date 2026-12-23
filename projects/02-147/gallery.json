@@ -1,0 +1,118 @@
+{
+  "title": "Project 147",
+  "category": "LIVE INTERACTIVE INSTALLATION · 2026",
+  "summary": "An interactive installation at Dib Bangkok connects eight game modules across seven PCs, eighteen 4K displays and six iPads.",
+  "role": "I designed the system architecture, developed all five Unreal and three Unity modules, and integrated the installation on site over four months.",
+  "externalLink": "https://thestandard.co/project-147-nawin-nuthong-chanel/",
+  "externalLabel": "View exhibition",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/VID_20261007_153629.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_153629.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1Cvfy-E_5ROACrxTQXLosldI0bjrMXsFh/view",
+      "poster": "media/VID_20261007_153629.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_153642.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_153642.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1aLBhjHZQtLzc6EgZ6t7LY8Ho3usYrOOz/view",
+      "poster": "media/VID_20261007_153642.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_154020.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_154020.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1Rp16RkVNPKwQSWO1RZP1K-oTNZyhErtF/view",
+      "poster": "media/VID_20261007_154020.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_165622.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_165622.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1fg8bQpgqSvXMLa5gCugV57XDTaR0ScI4/view",
+      "poster": "media/VID_20261007_165622.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_170732.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_170732.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1j9SldA-PGAt0gzvHOYjBOEr0aFHmaEDH/view",
+      "poster": "media/VID_20261007_170732.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_171155.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_171155.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1fxIf26sdfCiGTsIX46P1C2ln1jbHPYtr/view",
+      "poster": "media/VID_20261007_171155.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_180716.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_180716.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1YO1sNkyjK-at8Jlgr_GBiFJesO6pTVZZ/view",
+      "poster": "media/VID_20261007_180716.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_181439.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_181439.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1o-4yDdauKi0XazcxNq9jLjR4NIBHUs49/view",
+      "poster": "media/VID_20261007_181439.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_181743.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_181743.mp4",
+      "sourceLink": "https://drive.google.com/file/d/17rVys2WdIU2iAhoD0wtt4cmDG6S_yKZl/view",
+      "poster": "media/VID_20261007_181743.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_182549.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_182549.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1N0JIdZd7-pxyrh9eP5Sw67eMIiyVrIsC/view",
+      "poster": "media/VID_20261007_182549.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_184848.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_184848.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1Vd88s5TtLC2DJfju2tzP7ruYAa59q-5w/view",
+      "poster": "media/VID_20261007_184848.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/VID_20261007_185008.mp4",
+      "caption": "Project 147 · on-site play session · VID_20261007_185008.mp4",
+      "sourceLink": "https://drive.google.com/file/d/1jDt4kGH7SE2VkE5IektLGngVZ71mLnqJ/view",
+      "poster": "media/VID_20261007_185008.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/p147_childdead_ai.mp4",
+      "caption": "Childdead AI · Unity gameplay and behavior prototype",
+      "poster": "media/p147_childdead_ai.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/p147_highpass_filter_loop.mp4",
+      "caption": "High-pass filter loop · environment and effect prototype",
+      "poster": "media/p147_highpass_filter_loop.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/p147_customization_stacking.mp4",
+      "caption": "Customization stacking · interactive item customization",
+      "poster": "media/p147_customization_stacking.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/p147_recording_2026-09-13.mp4",
+      "caption": "Project 147 environment capture · September 13, 2026",
+      "poster": "media/p147_recording_2026-09-13.jpg"
+    }
+  ]
+}

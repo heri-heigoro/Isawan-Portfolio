@@ -1,0 +1,11 @@
+.detail-page{padding:44px 5% 100px}.detail-intro{max-width:850px;padding:65px 0}.detail-intro h1{font-size:clamp(52px,8vw,100px);margin:0 0 20px}.detail-intro>p:not(.eyebrow,.ownership){font-size:20px;color:#b2b9c2}.detail-role{border-top:1px solid var(--line);margin-top:38px;padding-top:25px;max-width:720px}.detail-role .mono{font-size:10px;color:var(--accent)}.detail-role p:last-child{font-size:14px;color:var(--muted);line-height:1.9}.gallery-section{border-top:1px solid var(--line);padding-top:55px}.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.gallery-grid figure{margin:0;min-width:0;background:var(--panel);border:1px solid var(--line)}.gallery-grid img,.gallery-grid video,.gallery-grid iframe{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:0;background:#05070a}.gallery-grid figcaption{padding:13px 16px;color:var(--muted);font-size:13px}.gallery-empty{grid-column:1/-1;min-height:220px;border:1px dashed #46505c;display:grid;place-items:center;text-align:center;padding:35px;color:var(--muted)}@media(max-width:600px){.detail-page{padding:30px 6% 65px}.detail-intro{padding:45px 0}.detail-intro h1{font-size:52px}.detail-intro>p:not(.eyebrow,.ownership){font-size:16px}.gallery-grid{grid-template-columns:1fr}.gallery-section .section-heading{display:block}}
+.gallery-grid video{aspect-ratio:auto;height:auto;max-height:78vh;object-fit:contain}
+.drive-source{display:block;margin-top:8px;color:var(--accent);font-size:12px}.discovery-media figcaption a{color:var(--study-color)}
+/* Preserve the complete frame of portrait and landscape project footage. */
+.gallery-grid video,.gallery-grid iframe{object-fit:contain;background:#05070a}
+
+.detail-intro .detail-role{margin:24px 0;padding-top:18px}
+.detail-role h2.mono{font-size:12px;font-weight:500;text-transform:uppercase;margin-bottom:8px}
+.detail-role p:last-child{font-size:16px;line-height:1.75;color:#c1c7ce;margin-bottom:0}
+.detail-intro>p.ownership{font-size:12px;margin-bottom:18px}
+@media(max-width:600px){.detail-role p:last-child{font-size:15px}}

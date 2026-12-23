@@ -1,0 +1,1 @@
+const siteConfig = {"sections": {"home": true, "work": true, "about": true, "toolkit": true, "lab": false, "chaos": true, "contact": true, "archiveHero": true}, "projects": {"invisible": true, "147": true, "rebirth": true, "diage": true, "foreverMiles": true, "templeBoy": true, "hotWings": true, "spookyGranny": true, "vrMuseum": true, "lottoAuto": true, "yacht": true}};

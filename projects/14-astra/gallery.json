@@ -1,0 +1,22 @@
+{
+  "title": "VR Museum",
+  "category": "PLAYCANVAS · VIRTUAL EXHIBITION",
+  "summary": "A virtual exhibition that visitors can explore on desktop or in immersive mode.",
+  "role": "I independently designed and built the UI and raycasting layer in PlayCanvas as part of a two-week development cycle.",
+  "externalLink": "",
+  "externalLabel": "",
+  "media": [
+    {
+      "type": "video",
+      "src": "media/vrMuseum_VR.mp4",
+      "caption": "VR Museum · VR mode",
+      "poster": "media/vrMuseum_VR.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/vrMuseum_Computer.mp4",
+      "caption": "VR Museum · desktop mode",
+      "poster": "media/vrMuseum_Computer.jpg"
+    }
+  ]
+}
