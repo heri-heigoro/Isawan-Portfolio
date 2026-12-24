@@ -5,7 +5,7 @@ async function loadGallery() {
     const response = await fetch(root.dataset.manifest, {cache:'no-store'});
     if (!response.ok) throw new Error('Could not read gallery manifest');
     const album = await response.json();
-    document.title = `${album.title} — Isawan`;
+    // Keep the descriptive page title authored in HTML for search and accessibility.
     if (!album.media?.length) {
       root.innerHTML = '<p class="gallery-empty">Your project album is ready. Add files to this project’s media folder and list them in gallery.json to display them here.</p>';
       return;

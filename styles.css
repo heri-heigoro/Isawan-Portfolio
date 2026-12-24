@@ -261,3 +261,32 @@ html:not(.motion-off) :is(.work-filters button,.archive-entry .art-orbit,.projec
 .documentation-grid figcaption strong,.documentation-grid figcaption span{display:block}
 .documentation-grid figcaption strong{color:var(--text);font-size:16px;margin-bottom:4px}
 @media(max-width:650px){.documentation-grid{grid-template-columns:1fr}.documentation-evidence{margin:40px 0 28px}}
+
+
+/* Portfolio QA: project context and scoped services */
+.project-type{display:inline-flex;align-items:center;max-width:100%;font:10px/1.4 'DM Mono',monospace;letter-spacing:.045em;text-transform:uppercase;color:var(--text);border:1px solid var(--line);border-radius:3px;padding:4px 7px;margin:0 0 9px;white-space:normal}
+.project-type-professional{border-color:#416176;color:#b7dcf2}
+.project-type-personal{border-color:#665785;color:#d5c5f3}
+.project-type-academic{border-color:#4c716b;color:#b9e3d9}
+.mission .project-type{font-size:8.5px;margin:2px 0 0;padding:2px 5px}
+.services-page .section{padding-block:72px}
+.service-hero h1{font-size:clamp(45px,7vw,100px);line-height:1.05;margin-bottom:24px}
+.service-hero>p:not(.eyebrow),.service-note{max-width:760px;color:var(--muted);line-height:1.7}
+.service-actions{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin-top:24px}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.service-card{min-width:0;border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.service-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.service-card-copy,.service-package{padding:22px}
+.service-card h3{font-size:clamp(20px,2.3vw,29px);font-weight:500;line-height:1.2;letter-spacing:-.035em;margin:0 0 12px}
+.service-card p,.service-card li{color:var(--muted);font-size:14px;line-height:1.6}
+.service-card .text-link{display:inline-block;margin:6px 9px 0 0;font-size:13px}
+.service-package ul{margin:0 0 20px;padding-left:18px}
+.service-package.recommended{border-color:var(--accent)}
+.service-package .eyebrow{color:var(--accent);margin-bottom:15px}
+.service-note{margin-top:25px}
+@media(max-width:800px){.services-grid{grid-template-columns:1fr 1fr}.service-hero h1{font-size:clamp(42px,8vw,65px)}}
+@media(max-width:540px){.services-grid{grid-template-columns:1fr}.services-page .section{padding:48px 6%}header nav{gap:9px;font-size:11px}header .brand{font-size:15px}.landing nav{gap:8px}.landing nav a{white-space:nowrap}.mission .project-type{font-size:8px}.service-card-copy,.service-package{padding:18px}}
+
+/* Compact service and work introduction; consistent package actions. */
+.service-package{display:flex;flex-direction:column}.service-package>.text-link{align-self:flex-start;margin-top:auto}.service-hero{padding-block:52px!important}.service-hero h1{font-size:clamp(42px,6vw,80px)}
+@media(max-width:600px){.archive-hero.section{padding-block:36px}.archive-hero h1{font-size:clamp(33px,9vw,47px);margin-bottom:16px}.service-hero{padding-block:42px!important}}
