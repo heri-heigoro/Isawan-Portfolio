@@ -2,7 +2,7 @@
   "title": "Lotto Auto",
   "category": "PYTHON · CONTENT AUTOMATION",
   "summary": "An automated reporting tool gathers draw results, generates a summary image and sends it to the team in Lark.",
-  "role": "I designed and built the entire reporting workflow in two weeks, from data collection and image generation to the web interface and delivery.",
+  "role": "I developed the reporting workflow from data collection and image generation to the web interface and delivery.",
   "externalLink": "",
   "externalLabel": "",
   "media": [

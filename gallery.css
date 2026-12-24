@@ -13,3 +13,17 @@
 .commission-feature{margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid #556678;border-left:4px solid #a6c5e7;border-radius:12px;background:rgba(140,180,220,.06)}
 .commission-feature h2{font-size:clamp(1.6rem,4vw,3.1rem);line-height:1.1;margin:.5rem 0 1rem}
 .commission-links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1rem}
+
+/* Project-first detail header. Desktop pairs copy with the reel; mobile reads title, reel, then details. */
+.detail-intro.has-preview{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"head reel" "copy reel";column-gap:clamp(32px,5vw,90px);align-items:start;align-content:start;padding:48px 0 65px}
+.detail-head{grid-area:head;min-width:0}
+.detail-copy{grid-area:copy;min-width:0}
+.detail-head>p:not(.eyebrow,.ownership){font-size:20px;color:#b2b9c2;margin-bottom:0}
+.detail-head>p.ownership{font-size:12px;margin-bottom:18px}
+.detail-intro.has-preview h1{font-size:clamp(46px,5.2vw,90px);overflow-wrap:anywhere}
+.detail-reel{grid-area:reel;margin:0;min-width:0;align-self:start}
+.detail-reel video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#05070a;border:1px solid var(--line)}
+.detail-reel figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;color:var(--muted);font-size:11px}
+.detail-reel button{border:1px solid var(--line);padding:8px 12px;min-height:36px;background:var(--panel);cursor:pointer}
+.detail-reel button:hover{color:var(--accent)}
+@media(max-width:880px){.detail-intro.has-preview{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "reel" "copy";gap:20px;padding:35px 0 45px}.detail-intro.has-preview h1{font-size:clamp(36px,8vw,60px)}.detail-head>p:not(.eyebrow,.ownership){font-size:16px}.detail-intro.has-preview .detail-role:first-child{margin-top:0}.detail-reel figcaption{padding:8px 0 0}}

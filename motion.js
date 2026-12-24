@@ -73,7 +73,7 @@ const portfolioMotion = (() => {
       '.chaos-heading', '.chaos-playground', '.chaos-caption',
       '.about > .eyebrow', '.about-layout > *', '.skill-columns > details',
       '.contact > *', '.archive-controls', '.gallery-grid figure',
-      '.archive-hero > :not(#motion)', '.detail-intro > *'
+      '.archive-hero > :not(#motion)', '.detail-intro:not(.has-preview) > *, .detail-copy > *'
     ].join(','));
     watch(targets, initial && !document.body.matches('.landing'));
     if (!initial) {

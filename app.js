@@ -36,7 +36,9 @@ const previewToggle = document.createElement('button');
 previewToggle.className = 'preview-toggle mono';
 previewToggle.hidden = true;
 art.append(previewToggle);
+const projectReduced = matchMedia('(prefers-reduced-motion: reduce)');
 let video, inView = false, stopped = false, manual = false;
+projectReduced.addEventListener('change', syncPreview);
 function syncPreview() {
   if (!video) return;
   const run = !stopped && (manual || (!paused && !navigator.connection?.saveData));
@@ -70,6 +72,7 @@ function showPreview(button) {
   video?.pause();
   video = null;
   manual = false;
+  stopped = false;
   previewToggle.hidden = true;
   const old = previewLink.lastElementChild;
   // Keep the previous frame only during the transition, even on slow networks.
@@ -87,7 +90,7 @@ function showPreview(button) {
       video = document.createElement('video');
       video.muted = video.loop = video.playsInline = true;
       video.preload = 'none';
-      video.src = preview + '.mp4';
+      video.src = preview + '.mp4?v=20261224-finalcuts2';
       video.poster = image.src;
       video.onerror = event => {
         if (video !== event.target) return;
@@ -104,7 +107,7 @@ function showPreview(button) {
     if (image === previewLink.lastElementChild) previewLink.replaceChildren();
   };
   previewLink.append(image);
-  image.src = preview ? preview + '.jpg' : cover;
+  image.src = preview ? preview + '.jpg?v=20261224-finalcuts' : cover;
 }
 
 const missionButtons = [...document.querySelectorAll('.mission')];

@@ -182,3 +182,82 @@ html:not(.motion-off) :is(.work-filters button,.archive-entry .art-orbit,.projec
 #project-ownership{margin:12px 0;color:var(--text)}
 @media(max-width:900px){.landing .intro{max-width:340px}}
 @media(min-width:601px) and (max-width:760px){.landing .intro{max-width:300px}}
+
+/* Homepage: keep the original visual language, put genuine project evidence first. */
+.landing .hero-copy h1{font-size:clamp(44px,5.1vw,76px);letter-spacing:-.055em;line-height:1.04}
+.landing .hero-copy{padding-top:clamp(55px,8vh,88px)}
+.landing .hero-copy .intro{margin-bottom:15px;max-width:540px;text-wrap:pretty;line-height:1.55}
+.hero-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:520px;margin:0 0 18px;pointer-events:auto}
+.hero-proof-card{min-width:0;background:rgba(16,21,27,.93);border:1px solid var(--line);display:block;overflow:hidden;color:var(--text);text-decoration:none;transition:border-color .2s}
+.hero-proof-card:hover,.hero-proof-card:focus-visible{border-color:var(--accent);color:var(--text)}
+.hero-proof-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero-proof-card span{display:block;padding:8px 10px;line-height:1.2}
+.hero-proof-card strong{display:block;font-size:13px;font-weight:600}
+.hero-proof-card small{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.landing .hero-copy .button{margin-top:0}
+.archive-entry .project-art[data-art="147"]{background:center/cover no-repeat url("previews/147.jpg?v=20261224-on-site")}
+.archive-entry .project-art[data-art="yacht"]{background:center/cover no-repeat url("previews/yacht.jpg")}
+.archive-entry .project-art[data-art="rebirth"]{background:center/cover no-repeat url("previews/rebirth.jpg")}
+.archive-entry .project-art[data-art="diage"]{background:center/cover no-repeat url("previews/diage.jpg")}
+.archive-entry .project-art:is([data-art="147"],[data-art="yacht"],[data-art="rebirth"],[data-art="diage"]) :is(.art-grid,.art-orbit,.art-core){display:none}
+.archive-entry .project-art:is([data-art="147"],[data-art="yacht"],[data-art="rebirth"],[data-art="diage"]) :is(.art-label,.art-caption){background:rgba(8,11,16,.82);padding:5px 8px;color:var(--text)}
+@media(min-width:901px){.landing .hero-copy{padding-bottom:100px}.landing .hero{min-height:clamp(730px,calc(100svh - 94px),1000px)}}
+@media(min-width:601px) and (max-width:900px){.landing .hero-copy h1{font-size:clamp(38px,6.3vw,58px)}.hero-proof{max-width:360px}}
+@media(max-width:600px){.landing .hero-copy{padding:74px 5% 0}.landing .hero-copy h1{font-size:clamp(33px,8.0vw,49px)}.landing .hero-copy .intro{max-width:100%;font-size:14px;margin-bottom:14px}.hero-proof{max-width:100%;gap:8px;margin-bottom:18px}.hero-proof-card span{padding:7px 7px}.hero-proof-card strong{font-size:12px}.hero-proof-card small{font-size:10px}.landing .planet-stage{height:clamp(260px,72vw,340px)}}
+
+/* December 24: work-first hierarchy and still-first previews. */
+.landing .hero-top{justify-content:flex-end}
+.landing .hero-top>span:first-child{display:none}
+.landing .hero-copy .intro{max-width:550px}
+.landing .hero-proof{max-width:560px}
+.landing .quick-links a[href="#contact"]{display:none}
+.landing .hero-bottom a[href="#work"]{display:none}
+.landing .hero-bottom{justify-content:space-between}
+.landing .hero-bottom button{margin-left:auto}
+.landing .mission:has(.mission-thumb){padding-left:116px;min-height:91px}
+.landing .mission-thumb{position:absolute;left:0;top:50%;transform:translateY(-50%);display:block;width:100px;height:58px;object-fit:cover;border:1px solid var(--line);border-radius:2px}
+.landing .mission.active .mission-thumb{border-color:var(--accent)}
+.archive-entry[data-archive-preview] .project-art{position:relative;height:auto;aspect-ratio:16/9;overflow:hidden;background:#11161d}
+.archive-entry[data-archive-preview] .project-art>:not(.archive-cover-link){display:none!important}
+.archive-cover-link,.archive-cover-link .archive-cover,.archive-cover-link .archive-hover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.archive-cover-link{display:block;z-index:1;overflow:hidden;background:#10151b}
+.archive-cover-link:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.archive-cover-link .archive-hover-video{opacity:0;pointer-events:none;transition:opacity .16s ease}
+.archive-cover-link.is-playing .archive-hover-video{opacity:1}
+.archive-entry[data-archive-preview] .project-description h3{display:none}
+.archive-entry[data-archive-preview] .project-description h2{margin:7px 0 11px}
+.archive-entry[data-archive-preview] .project-description .ownership{margin-bottom:10px}
+@media(max-width:900px){.landing .mission:has(.mission-thumb){padding-left:105px}.landing .mission-thumb{width:90px;height:52px}}
+@media(max-width:600px){
+  .landing .hero-top{display:none}
+  .landing .hero-copy{padding-top:42px}
+  .landing .hero-copy h1{margin-bottom:20px}
+  .landing .hero-proof{gap:7px}
+  .landing .hero .quick-links{margin-left:12px}
+  .landing .hero .planet-stage{height:clamp(172px,48vw,232px);margin-top:5px}
+  .landing .planet-label{display:none}
+  .landing .planet-hint{font-size:9px}
+  .landing .hero-bottom{justify-content:flex-end}
+  .landing .mission:has(.mission-thumb){padding-left:85px;min-height:79px;padding-block:10px}
+  .landing .mission-thumb{width:74px;height:45px}
+  .landing .mission strong{font-size:20px}
+  .landing .mission-tags{font-size:10px}
+  .archive-entry[data-archive-preview] .project-description h2{font-size:25px;margin-bottom:9px}
+}
+@media(prefers-reduced-motion:reduce){.archive-cover-link .archive-hover-video{transition:none}}
+
+/* Keep the first-read content visible immediately. */
+.landing:not(.exploring) :is(h1 span,h1 em,.intro,.hero-copy .button,.quick-links){animation:none!important;opacity:1!important}
+
+/* Selected documentation evidence: original excerpts only, no full manuals. */
+.documentation-evidence{margin:56px 0 42px;padding-top:28px;border-top:1px solid var(--line)}
+.documentation-evidence h2{font-size:clamp(29px,4vw,48px);line-height:1.14;letter-spacing:-.035em;margin:8px 0 12px}
+.documentation-evidence>p:not(.eyebrow){max-width:780px;color:var(--muted);line-height:1.65;margin:0 0 24px}
+.documentation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.documentation-grid figure{margin:0;border:1px solid var(--line);background:var(--panel)}
+.documentation-grid a{display:block;background:#fff}
+.documentation-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.documentation-grid figcaption{padding:14px;color:var(--muted);font-size:14px;line-height:1.42}
+.documentation-grid figcaption strong,.documentation-grid figcaption span{display:block}
+.documentation-grid figcaption strong{color:var(--text);font-size:16px;margin-bottom:4px}
+@media(max-width:650px){.documentation-grid{grid-template-columns:1fr}.documentation-evidence{margin:40px 0 28px}}

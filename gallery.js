@@ -23,7 +23,7 @@ async function loadGallery() {
         const id = item.src.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/))([\w-]+)/)?.[1];
         return id ? `<figure><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${escapeHtml(item.caption || album.title+' video')}" loading="lazy" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>` : '';
       }
-      if (item.type === 'video') return `<figure><video controls preload="metadata" src="${src}"${item.poster?` poster="${escapeHtml(item.poster)}"`:''}></video>${caption || sourceLink?`<figcaption>${caption}${sourceLink}</figcaption>`:''}</figure>`;
+      if (item.type === 'video') return `<figure><video controls preload="metadata"${album.silent?' muted playsinline':''} src="${src}"${item.poster?` poster="${escapeHtml(item.poster)}"`:''}></video>${caption || sourceLink?`<figcaption>${caption}${sourceLink}</figcaption>`:''}</figure>`;
       return `<figure><a href="${src}" target="_blank"><img src="${src}" alt="${escapeHtml(item.alt || item.caption || album.title)}" loading="lazy"></a>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;
     }).join('');
     portfolioMotion.watch(root.querySelectorAll('figure'));
@@ -32,3 +32,35 @@ async function loadGallery() {
   }
 }
 loadGallery();
+
+// One silent project reel; no automatic playback in the album below.
+const reel = document.querySelector('.detail-reel video');
+if (reel) {
+  const toggle = document.querySelector('.detail-reel button');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, stopped = false, manual = false;
+  reel.muted = true;
+  function label() {
+    toggle.textContent = reel.paused ? 'Play preview' : 'Pause preview';
+    toggle.setAttribute('aria-label', toggle.textContent);
+  }
+  function syncReel() {
+    const allowed = manual || (!portfolioMotion.paused && !navigator.connection?.saveData);
+    if (!visible || document.hidden || stopped || !allowed) {reel.pause(); label(); return;}
+    reel.play().catch(() => {label();});
+  }
+  toggle.addEventListener('click', () => {
+    manual = reel.paused; stopped = !manual; syncReel();
+  });
+  reel.addEventListener('play', label);
+  reel.addEventListener('pause', label);
+  reel.addEventListener('error', () => {toggle.hidden = true;});
+  new IntersectionObserver(([entry]) => {
+    visible = entry.intersectionRatio >= .15; syncReel();
+  }, {threshold:.15}).observe(reel);
+  document.addEventListener('visibilitychange', syncReel);
+  document.addEventListener('motionchange', () => {manual = false; syncReel();});
+  reduced.addEventListener('change', syncReel);
+  root.addEventListener('play', event => {if (event.target.matches('video')) {stopped = true; reel.pause();}}, true);
+  label();
+}
