@@ -1,8 +1,8 @@
 {
   "title": "Spooky Granny Drift",
   "category": "HORROR · THAILAND HORROR JAM 2024",
-  "summary": "A late-night ride takes a strange turn when the player takes a shortcut around a police checkpoint.",
-  "role": "I worked on game development from the initial system design through implementation with Night to meet you for Thailand Horror Jam 2024.",
+  "summary": "A first-person folk-horror game combining exploration, character interactions, dialogue, and scripted endings.",
+  "role": "I implemented the core gameplay loop, player movement, raycast-based interactions, dialogue progression, Granny enemy movement and ending logic. I also rigged characters and contributed to jumpscare cutscenes, lighting and post-processing.",
   "externalLink": "https://night-to-meet-you.itch.io/spooky-granny-drift",
   "externalLabel": "View game on itch.io",
   "media": [

@@ -1,8 +1,8 @@
 {
   "title": "VR Museum",
   "category": "PLAYCANVAS · VIRTUAL EXHIBITION",
-  "summary": "A virtual exhibition that visitors can explore on desktop or in immersive mode.",
-  "role": "I developed the PlayCanvas UI and interaction layer as part of a two-week development cycle.",
+  "summary": "A cross-platform museum application that combines interactive exhibits, 3D model viewing, quizzes and navigation in VR and desktop modes.",
+  "role": "I developed the complete PlayCanvas application system over a two-week development cycle, including the interface, 3D model viewer, exhibit information, enlarged image viewer, quizzes and locomotion.",
   "externalLink": "",
   "externalLabel": "",
   "media": [

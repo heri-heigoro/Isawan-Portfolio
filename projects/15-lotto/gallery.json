@@ -1,8 +1,8 @@
 {
   "title": "Lotto Auto",
   "category": "PYTHON · CONTENT AUTOMATION",
-  "summary": "An automated reporting tool gathers draw results, generates a summary image and sends it to the team in Lark.",
-  "role": "I developed the reporting workflow from data collection and image generation to the web interface and delivery.",
+  "summary": "An automated pipeline retrieves published lottery results, renders five templated images and delivers them to the team in Lark.",
+  "role": "I built an end-to-end Python workflow from web data scraping to image rendering and delivery. Adaptive polling adjusts request frequency around draw dates, Thai holidays and publication time. An artist-friendly configuration controls colors, fonts, strokes and letter spacing before Pillow renders the five image templates.",
   "externalLink": "",
   "externalLabel": "",
   "media": [

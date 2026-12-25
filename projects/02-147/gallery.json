@@ -1,8 +1,8 @@
 {
   "title": "Project 147",
   "category": "LIVE INTERACTIVE INSTALLATION · 2026",
-  "summary": "An interactive installation by Nawin Nuthong for the inaugural CHANEL Gateway Commission at Dib Bangkok. Eight interactive modules come together in a coordinated visitor experience.",
-  "role": "I developed eight interactive modules and integrated the live installation over four months, supporting testing, on-site deployment and technical handover.",
+  "summary": "An interactive installation by Nawin Nuthong for the inaugural CHANEL Gateway Commission at Dib Bangkok, connecting eight interactive modules in a live visitor experience.",
+  "role": "Over four months, I developed software across eight interactive modules, from gameplay and character customization to shared application state and multi-screen display integration. I implemented the complete character customization application and deployed it on iPads, including a custom JavaScript compatibility layer that resolves Unity WebGL keyboard-event registration issues on iOS Safari while preserving other input handlers for touch-based operation. Artwork and Spine animations were created by the art team. I also built input-routing and startup tools, adapting the implementation as artistic and hardware requirements evolved.",
   "externalLink": "https://thestandard.co/project-147-nawin-nuthong-chanel/",
   "externalLabel": "View exhibition",
   "media": [

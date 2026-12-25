@@ -2,7 +2,7 @@
   "title": "ForeverMiles",
   "category": "UNITY · RETRO DRIVING GAME",
   "summary": "A retro endless driving game built for Thailand Summer Jam 2025 around a road trip with no brakes.",
-  "role": "I designed the driving rules, planned the Unity project, programmed the gameplay and released a playable build.",
+  "role": "I developed the three-lane driving mechanics, distance-based speed and difficulty scaling, obstacle collision and energy recovery, and a JSON-backed local high-score system. I also created custom pixel-style shaders and particle effects in Unity.",
   "externalLink": "https://vmukgoma.itch.io/forever-miles",
   "externalLabel": "View game on itch.io",
   "media": [

@@ -27,3 +27,13 @@
 .detail-reel button{border:1px solid var(--line);padding:8px 12px;min-height:36px;background:var(--panel);cursor:pointer}
 .detail-reel button:hover{color:var(--accent)}
 @media(max-width:880px){.detail-intro.has-preview{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "reel" "copy";gap:20px;padding:35px 0 45px}.detail-intro.has-preview h1{font-size:clamp(36px,8vw,60px)}.detail-head>p:not(.eyebrow,.ownership){font-size:16px}.detail-intro.has-preview .detail-role:first-child{margin-top:0}.detail-reel figcaption{padding:8px 0 0}}
+
+/* Project 147: the commission credit sits below the video, leaving contribution visible earlier. */
+.detail-intro.has-commission{grid-template-rows:min-content 1fr}
+.detail-media{grid-area:reel;min-width:0;align-self:start}
+.detail-media .commission-feature{margin:16px 0 0;padding:clamp(14px,2vw,24px)}
+.detail-media .commission-feature h2{font-size:clamp(1.4rem,2.3vw,2.25rem);margin:.5rem 0 .75rem}
+.detail-media .commission-feature p:not(.eyebrow){font-size:15px;line-height:1.65;margin-bottom:0}
+.detail-media .commission-links{gap: .5rem 1rem;margin-top:.75rem}
+.detail-media .commission-links a{font-size:14px}
+@media(max-width:880px){.detail-intro.has-commission{grid-template-rows:auto auto auto}.detail-media .commission-feature{margin-top:12px}.detail-media .commission-feature h2{font-size:clamp(1.3rem,4.5vw,1.7rem)}}

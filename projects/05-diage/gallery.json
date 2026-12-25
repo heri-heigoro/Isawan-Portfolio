@@ -1,8 +1,8 @@
 {
   "title": "DIAGE Festival",
   "category": "LIVE AUDIOVISUAL SYSTEM · 2026",
-  "summary": "A live performance at DIAGE Festival turns sound into changes in character expression, materials and lighting.",
-  "role": "I designed the live control system, set up the Unreal Engine project and built the connections between audio inputs, visual effects and performer controls.",
+  "summary": "A live performance at DIAGE Festival uses real-time audio-reactive visuals and performer-controlled scene parameters.",
+  "role": "I developed custom Unreal Engine plugins and integrated the live audiovisual control system to translate the artist's brief into controllable parameters. MIDI controls mesh blend shapes, lighting, color, materials, camera angles, animation and post-processing.",
   "externalLink": "https://www.diagefestival.com/",
   "externalLabel": "Visit festival website",
   "media": [

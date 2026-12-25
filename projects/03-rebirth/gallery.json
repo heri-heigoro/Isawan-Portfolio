@@ -1,8 +1,8 @@
 {
   "title": "Rebirth Royale ’95",
   "category": "TWO-PLAYER MOTION GAME · 2026",
-  "summary": "Two players dodge hazards and match body poses using a single webcam.",
-  "role": "I designed and built the tracking and gameplay systems in Unity. Game design: kowsuai. Sound engineering: Sinin.me.",
+  "summary": "A two-player motion-controlled Unity game where players dodge hazards and match poses using a single webcam.",
+  "role": "I built the pose-tracking and gameplay systems, including player association, pose matching and tracking-aware scoring. I implemented adaptive landmark smoothing based on the One Euro Filter (Casiez et al., CHI 2012) to balance stationary jitter and fast-motion responsiveness. Game design: kowsuai; sound engineering: Sinin.me.",
   "externalLink": "https://vmukgoma.itch.io/rebirth-royale-95",
   "externalLabel": "Play the prototype",
   "media": [
@@ -11,6 +11,12 @@
       "src": "media/2611_RebirthRoyale.mp4",
       "caption": "Rebirth Royale ’95 · gameplay",
       "poster": "media/2611_RebirthRoyale.jpg"
+    },
+    {
+      "type": "video",
+      "src": "media/pose-authoring-demo.mp4",
+      "caption": "Pose Authoring Tool · Single- and two-person landmark extraction and template generation. Reference photos: lululemon athletica and Barry Goyette (CC BY 2.0; links below).",
+      "poster": "media/pose-authoring-demo.jpg"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "title": "เด็กวัด (Temple Boy)",
   "category": "UNITY · HORROR RHYTHM GAME",
-  "summary": "A 2D horror rhythm game for Thailand Horror Jam 2025. Players follow directional prompts to perform a sequence of prayers.",
-  "role": "I designed and programmed the gameplay systems in Unity from the first prototype. kowsuai handled art direction and sound design.",
+  "summary": "A 2D horror rhythm game for Thailand Horror Jam 2025, built around timed directional inputs and escalating difficulty.",
+  "role": "I implemented the core game loop, randomized input sequences, score-based difficulty scaling, quick-time events that insert or remove arrows during play, and score-gated secret combos. kowsuai handled art direction and sound design.",
   "externalLink": "https://vmukgoma.itch.io/templeboy",
   "externalLabel": "View game on itch.io",
   "media": [
